@@ -1,5 +1,7 @@
 This chapter covers language fundamentals
 
+***
+
 Below are the basic concepts of Java programming language 
 
       1. Identifier
