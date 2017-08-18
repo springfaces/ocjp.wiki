@@ -31,6 +31,5 @@ while declaring identifier we have some restriction which we need to consider in
         **Rules 1:** The only allowed characters in java are 
                  a to z; A to Z; 0 to 9;  _; $.
 
-      ** Identifiers can not start with numbers **
-           **ex: 123total ---> compiletime error**
-
+         Identifiers can not start with numbers           
+                ex: 123total ---> compiletime error
