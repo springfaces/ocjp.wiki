@@ -34,8 +34,7 @@ while declaring identifier we have some restriction which we need to consider in
 **Rule 2:** Identifiers can not start with numbers           
  ex: 123total ---> compiletime error
 
-**Rule 3:** Identifier are case sensitive 
- ex: String Number; String NUMBER; String number; all are different
+**Rule 3:** Identifier are case sensitive <br/> ex: String Number; String NUMBER; String number; all are different
  java is a case sensitive language.
 
 **Rule 4:** There is no length limit for java identifiers but its always recommended to restrict to 15 character
