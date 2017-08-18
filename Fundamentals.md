@@ -2,15 +2,15 @@ This chapter covers language fundamentals
 
 Below are the basic concepts of Java programming language 
 
-     ** 1. Identifier**
-      **2. Reserved Keywords**
-      **3. Data types**
-      **4. Literals**
-      **5. Arrays**
-      **6. Type of Variables**
-      **7. var-arg methods**
-      **8. Main method**
-      **9. command line arguments**
+     **** 1. Identifier****
+      ****2. Reserved Keywords****
+      ****3. Data types****
+      ****4. Literals****
+      ****5. Arrays****
+      ****6. Type of Variables****
+      ****7. var-arg methods****
+      ****8. Main method****
+      ****9. command line arguments****
 
 
 **Identifier:** The name of the program is called Identifier, Identifier gives meaning to a piece of code that can be a class a method an interface a class member(instance variables, static variables etc..) 
