@@ -17,3 +17,9 @@ Welcome to the ocjp wiki!
   *Know how to read or write to object field
   *Explain an Object life cycle(Creation reassignment and garbage collection)
   *Develop code that uses wrapper classes such as Boolean, Double and Integer
+
+## Using Operators and Declaration Constructs
+  *Use Java operators; use parentheses to override operator precedence
+  *Test equality between strings and other objects using == and .equals
+  *Care if and if/else and ternary construct
+  *Use switch satement
