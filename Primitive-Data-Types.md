@@ -21,7 +21,7 @@ Integral Datatypes                Floating-point datatypes
     |->int
     |->long
 
-In Java programming language we have 8 primitive datatypes
+In Java programming language we have 8 primitive datatypes<br/>
 **byte, short, int, long, flat, double, char, Boolean**
 
 
