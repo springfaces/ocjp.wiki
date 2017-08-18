@@ -28,8 +28,22 @@ We can identify above identifiers from the example program.
 
 while declaring identifier we have some restriction which we need to consider in java programming.
      
-        **Rules 1:** The only allowed characters in java are 
+         Rule 1: The only allowed characters in java are 
                  a to z; A to Z; 0 to 9;  _; $.
 
-         Identifiers can not start with numbers           
+         Rule 2: Identifiers can not start with numbers           
                 ex: 123total ---> compiletime error
+          
+         Rule 3: Identifier are case sensitive 
+                ex: String Number; String NUMBER; String number; all are different
+                java is a case sensitive language.
+
+         Rule 3: There is no length limit for java identifiers but its always recommended to restrict to 15 character
+         which is good for code readability
+
+         Rule 4: Reserved keywords are not allowed to use for identifiers
+
+         Rule 5: We can use all predefined Java class names and interfaces names in declaring identifiers but its not
+         recommended which leads to bad coding standards
+    
+         
