@@ -5,11 +5,11 @@ Primitive Data types are divided in to 3 sub-types,
         b) Char Datatype
         c) Boolean Datatype    
     
-                                **Primitive Datatypes(8 types)
+                                Primitive Datatypes(8 types)
                                             |
               ----------------------------------------------------------------
              |                              |                                 | 
-     **  Numeric Datatypes**        ** Char Datatypes**             ** Boolean Datatypes**
+      Numeric Datatypes               Char Datatypes                   Boolean Datatypes
     (To represent numbers)         (To represent Characters)        (logical representation)true or false
              |
         -------------------------------  
