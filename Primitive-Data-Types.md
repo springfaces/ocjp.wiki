@@ -25,5 +25,16 @@ In Java programming language we have 8 primitive datatypes<br/>
 **byte, short, int, long, flat, double, char, Boolean**
 
 
+byte: size: 1 byte which is equivalent to 8 bits
+      range: -128 to 127
+
+* * * The most significant bit is called signed bit. 0 means +ve value, 1 means -ve value
+* * * +ve numbers represented directly in the memory where as -ve numbers represent in 2's compliment form 
+
+* * *       
+
+
+
+
 
 
