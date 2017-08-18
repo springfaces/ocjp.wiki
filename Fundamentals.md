@@ -27,6 +27,7 @@ Below are the basic concepts of Java programming language
 We can identify above identifiers from the example program.
 
 while declaring identifier we have some restriction which we need to consider in java programming.
+
 **Rule 1:** The only allowed characters in java are 
   a to z; A to Z; 0 to 9;  _; $.
 
