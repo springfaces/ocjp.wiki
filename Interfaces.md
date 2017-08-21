@@ -26,3 +26,11 @@ Hence an Interface is a contract between Client and Service provider
 
 **What is an Interface**: 
       Any Service Requirement Specification or Any contract between client and service provider or 100% pure abstract class is called an interface.
+
+The main advantage of Interface:
+ We can achieve security, because we are not highlighting our internal implementation
+
+ Enhancement will be very easy, because without effecting outside person we can change out internal implementation
+
+ Two different systems can communicate via Interface
+ 
