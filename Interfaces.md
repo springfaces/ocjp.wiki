@@ -117,3 +117,49 @@ For interface variable it's mandatory to initialize at the time of declaration, 
 🥇 Exam point of view the question we can anticipate is the wrong combination of access specified to confuse. 
 
     
+### Interface Naming conflicts:
+case 1: Method Naming conflict:
+    If two interfaces contains a method with the same signature and same return type  in the implementation class we can 
+    provide implementation for only one method 
+    
+` ex: interface one {
+           public void m1();
+         }
+         interface two {
+          public void m1();
+         }
+         class Test implements m1, m2 {
+          public void m1() {}
+         }`
+
+case 2: If Tow interfaces contains a method with some name but different args then, in the implementation class we have to provide implementation for both methods  and these methods are considered as overloaded methods
+  'ex: interface one {
+         public void m1();
+       }
+       interface two {
+         public void m1(int x);
+       }
+       
+       public class Test implements one, two {
+         public void m1() {}
+         public void m1(int x){}
+       }
+       '
+The above example we can identify method overloading though interface implementation.
+
+
+case 3: If two interfaces contains a method with same signature but different return types, then it is not possible to implement both interfaces at a time.
+
+       interface one  { public void m1(); }
+       interface two { public int m1(); }
+we can write any java class which implements both interfaces......fix  it 
+
+question: Is it possible a java class can implement any no of interface simultaneously?
+yes, except if two interfaces contains am method with same signature but different return type.
+
+
+### Variable Naming conflict: 
+ If you implement two interfaces containing same variable name then the class will throw compile time error "reference type is ambiguous"
+ 
+ 'ex: class Test implements x, y { public static void main(String [] args) { out.print(x);} } 
+     o/p: compiletime error'
