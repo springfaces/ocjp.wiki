@@ -194,4 +194,98 @@ ex: By implementing serializeable  interface we can send object across the n/w a
 An Adapter class is a simple java class that implements an interface, an interface only with empty implementation
 
 
+ex: interface x { m1(); m2(); } 
+ abstract class Adapterx implements x {
+    empty implementation
+}
+If we create an object for this empty result so, for this class we declare as abstract by default its abstract
 
+If we implement an interface directly compulsory we should provide implementation for every method of that interface, whether we are interested or not whether it is required or not. It increases length of the code so that readability will be reduced.
+ ex: class Test implements x {
+       m1(){}
+       m2(){}
+       m3(){}
+       .....
+     }
+If we extended adapter class instead of implementation interface directly then we have to provide implementation then we have to provide implementation of only for required method but not all, this approach reduces length of the code and improves the readability.
+
+class Test extends Adapter { ..... }
+
+### Concreate class Vs Abstract class Vs Interface:
+
+We don't have anything about implementation just we have requirement specification, then we should go for interface 
+   ex: Servlet
+We are talking about implementation but not completely( just partial implementation) then we should go for abstract class
+  ex: Generic - Servlet
+      HttpServlet
+We are talking about implementation completely and ready to provide service, then we should go for concrete class 
+   ex: Our own Servlet
+
+ 
+***
+# Difference between Interfaces & Abstract classes 🥇 
+
+
+1 🥇  Interface -vs- Abstract: 
+   If we don't know anything about the implementation just we have requirement specification then we should go for interface
+  
+   If we are talking about implementation but not completely (partial implementation) then we should go for Abstract classes
+
+***
+
+2 🥇  Interface -vs- Abstract
+   Every method present inside interface is by default public and abstract
+  
+   Every method present inside abstract class need not be public and abstract, we can take concrete methods also
+
+***
+
+3  🥇  Interface -vs- Abstract:
+   The following modifiers are not allowed for interface methods
+           strictfp, private, protected, final, native, synchronized
+ 
+   There is no restriction for abstract class method modifiers we can use any modifier
+***
+
+4 🥇  Interface -vs- Abstract: 
+   Every variable present inside interface is public, static, final, by default whether we can declare or not
+   
+   Abstract class variables need not be public, final  static.
+***
+
+5  🥇  Interface -vs- Abstract:
+   For the interface variables we can't declare the following modifiers
+         private, protected, transient, volatile
+   
+   There is no restrictions for abstract variable modifiers
+***
+
+6  🥇  Interface -vs- Abstract:
+    For the interface variables compulsory we should perform initialization at the time of declaration itself
+  
+    For the abstract class variables there is no restriction like to perform initialization at the time of declaration
+***
+
+7  🥇  Interface -vs- Abstract:
+   Inside interface we can not declare instance and static blocks
+  
+   Inside abstract class we can declare static and instance blocks
+
+8  🥇  Interface -vs- Abstract:
+    Inside interface can not take constructors
+   
+    Inside abstract class we can take constructors 
+
+***
+
+💯 question: Inside abstract class we can take constructor but we can't create object of abstract class, what is the need?
+
+    Abstract class constructor will be executed whenever we create child class object to perform initialization of parent class instance variable at parent level only and this constructor meant for child object creation only
+
+💯 question: Inside interface every method should be abstract where as in abstract class we can take only abstract methods then what is the need of interface?
+
+    Interface purpose we can replace abstract class, but it is not good programming practice. We are miss using the role of abstract class
+    We should bring abstract class into picture whenever we are talking about implementation.
+
+
+    
