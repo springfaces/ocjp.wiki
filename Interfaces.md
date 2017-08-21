@@ -226,52 +226,52 @@ We are talking about implementation completely and ready to provide service, the
 # Difference between Interfaces & Abstract classes 🥇 
 
 
-1 🥇  Interface -vs- Abstract: 
+1 🥇  Interface -vs- Abstract: <br/>
    If we don't know anything about the implementation just we have requirement specification then we should go for interface
   
    If we are talking about implementation but not completely (partial implementation) then we should go for Abstract classes
 
 ***
 
-2 🥇  Interface -vs- Abstract
+2 🥇  Interface -vs- Abstract<br/>
    Every method present inside interface is by default public and abstract
   
    Every method present inside abstract class need not be public and abstract, we can take concrete methods also
 
 ***
 
-3  🥇  Interface -vs- Abstract:
+3  🥇  Interface -vs- Abstract:<br/>
    The following modifiers are not allowed for interface methods
            strictfp, private, protected, final, native, synchronized
  
    There is no restriction for abstract class method modifiers we can use any modifier
 ***
 
-4 🥇  Interface -vs- Abstract: 
+4 🥇  Interface -vs- Abstract: <br/>
    Every variable present inside interface is public, static, final, by default whether we can declare or not
    
    Abstract class variables need not be public, final  static.
 ***
 
-5  🥇  Interface -vs- Abstract:
+5  🥇  Interface -vs- Abstract:<br/>
    For the interface variables we can't declare the following modifiers
          private, protected, transient, volatile
    
    There is no restrictions for abstract variable modifiers
 ***
 
-6  🥇  Interface -vs- Abstract:
+6  🥇  Interface -vs- Abstract:<br/>
     For the interface variables compulsory we should perform initialization at the time of declaration itself
   
     For the abstract class variables there is no restriction like to perform initialization at the time of declaration
 ***
 
-7  🥇  Interface -vs- Abstract:
+7  🥇  Interface -vs- Abstract:<br/>
    Inside interface we can not declare instance and static blocks
   
    Inside abstract class we can declare static and instance blocks
 
-8  🥇  Interface -vs- Abstract:
+8  🥇  Interface -vs- Abstract:<br/>
     Inside interface can not take constructors
    
     Inside abstract class we can take constructors 
