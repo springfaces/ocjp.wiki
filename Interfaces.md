@@ -65,5 +65,24 @@ When ever we are implementing an interface method, compulsory it should be decla
 
 ### Interface Methods:  
 
-
+ Whether we are declaring or not every interface method by default is public 
  
+          -default, public and abstract
+      ex: interface Interf {
+              void m1();
+          }
+
+  To make method available for every implementation class.
+
+### Abstract 
+     Because interface methods  specific requirement but not implementation 
+     hence the following method declarations are equal inside interface
+         void m1();  
+         public void m1();
+         abstract void m1();
+         public abstract void m1();
+As every interface method by default is public & abstract the following modifiers are not applicable for interface methods
+     private, protected, default, final 
+     static, strictfp, synchronized, native
+hence the declaration should be like this -> public abstract void m1(); should end with ; no implementation 💯 
+
