@@ -33,4 +33,9 @@ The main advantage of Interface:
  Enhancement will be very easy, because without effecting outside person we can change out internal implementation
 
  Two different systems can communicate via Interface
+
+
+### Declaration and Implementation of an Interface:
+
+
  
