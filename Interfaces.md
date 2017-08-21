@@ -52,7 +52,7 @@ If a class Implements an interface compulsory we should provide implementation f
 
 When ever we are implementing an interface method, compulsory it should be declared as public otherwise we will get compiletime error.
 
-##Extends vs Implements:
+## Extends vs Implements:
          A class can extend only one class at a time
          A class can implement any no of interfaces at a time
          A class can extend a class and can implement any no of interfaces simultaneously
@@ -63,7 +63,7 @@ When ever we are implementing an interface method, compulsory it should be decla
           }
           interface c extends a, b { }
 
-###Interface Methods:  
+### Interface Methods:  
 
 
  
