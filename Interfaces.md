@@ -39,5 +39,31 @@ The main advantage of Interface:
 
 We can declare an Interface by using  interface keyword, we can implement an interface by using implements keyword.
 
+    ex: interface Intef{ 
+             void m1();
+             void m2();
+        }
+        abstract class ServiceProvider implements Intef{
+             public void m1() {
+              //
+             }
+        }
+If a class Implements an interface compulsory we should provide implementation for every method of  that interface otherwise we have to declare class as abstract, violation leads to compile-time error.
+
+When ever we are implementing an interface method, compulsory it should be declared as public otherwise we will get compiletime error.
+
+##Extends vs Implements:
+         A class can extend only one class at a time
+         A class can implement any no of interfaces at a time
+         A class can extend a class and can implement any no of interfaces simultaneously
+     
+      ex: interface a {
+          }
+          interface b {
+          }
+          interface c extends a, b { }
+
+###Interface Methods:  
+
 
  
