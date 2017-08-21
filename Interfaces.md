@@ -10,3 +10,19 @@
 7. Adapter Interface
 8. Abstract class vs Concreter class vs Interface
 9. Difference between abstract class and Interface
+
+
+Interface: 
+     Any service requirement specification(SRS) is considered as Interface
+     From client perspective an interface defines the set of service what client is expecting.
+     From Service provider point of view an Interface defines the set of services what provider is offering.
+Hence an Interface is a contract between Client and Service provider
+     
+     ex: Bank ATM GUI Screen -> provides set of interfaces for customers
+         Grocery checkout screen -> provides set of interfaces of checkout and payment.
+     With in the Interface we can't writer any implementation because it has to highlight just the set of services what
+     wer are offering or what you are expecting. Hence every method present inside interface should be abstract. Due to 
+     this interface is considered to be 100% pure abstract class.
+
+What is an Interface: 
+      Any Service Requirement Specification or Any contract between client and service provider or 100% pure abstract class is called an interface.
