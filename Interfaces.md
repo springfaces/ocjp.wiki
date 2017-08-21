@@ -24,5 +24,5 @@ Hence an Interface is a contract between Client and Service provider
      wer are offering or what you are expecting. Hence every method present inside interface should be abstract. Due to 
      this interface is considered to be 100% pure abstract class.
 
-What is an Interface: 
+**What is an Interface**: 
       Any Service Requirement Specification or Any contract between client and service provider or 100% pure abstract class is called an interface.
