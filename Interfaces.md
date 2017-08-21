@@ -161,5 +161,5 @@ yes, except if two interfaces contains am method with same signature but differe
 ### Variable Naming conflict: 
  If you implement two interfaces containing same variable name then the class will throw compile time error "reference type is ambiguous"
  
- 'ex: class Test implements x, y { public static void main(String [] args) { out.print(x);} } 
-     o/p: compiletime error'
+ ex: class Test implements x, y { public static void main(String [] args) { out.print(x);} } 
+     o/p: compiletime error
