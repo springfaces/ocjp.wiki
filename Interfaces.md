@@ -37,5 +37,7 @@ The main advantage of Interface:
 
 ### Declaration and Implementation of an Interface:
 
+We can declare an Interface by using  interface keyword, we can implement an interface by using implements keyword.
+
 
  
