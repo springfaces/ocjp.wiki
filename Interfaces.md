@@ -163,3 +163,35 @@ yes, except if two interfaces contains am method with same signature but differe
  
  ex: class Test implements x, y { public static void main(String [] args) { out.print(x);} } 
      o/p: compiletime error
+ ->There may be a chance of 2 interfaces containing same variable name which may raise variable conflict, we can resolve the conflict by using interface names  
+       ex: one.X and two.X
+
+
+
+### Maker Interface:
+ex: India
+
+If an interface doesn't have any method implementing that interface, if our object gets ability such type of interfaces are called marker interface or Tag interface or ability interface.
+
+        ex: Serializable, Clonable, RandomAccess, Single Thread mode
+ these interfaces are marked from some ability
+
+ex: By implementing serializeable  interface we can send object across the n/w and we can save state of the object to a file this extra ability is provided thorough seriable interface 
+
+    By implementing cloneable interface our object will be in a position to provide exactly duplicate object
+    
+ Q1: Marker interface wont contain any method then how the objects will get that special ability?
+     Jvm is responsible to provide required ability in marker interface.
+
+ Q2: Why JVM is providing ability to marker interfaces?
+     TO reduce the complexity of the program
+
+ Q3: Is it possible to provide our own Marker interface?
+     Yes, but JVM customization is required.
+
+
+### Adapter Class:
+An Adapter class is a simple java class that implements an interface, an interface only with empty implementation
+
+
+
