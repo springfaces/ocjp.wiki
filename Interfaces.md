@@ -86,3 +86,34 @@ As every interface method by default is public & abstract the following modifier
      static, strictfp, synchronized, native
 hence the declaration should be like this -> public abstract void m1(); should end with ; no implementation 💯 
 
+
+### Interface Variables:
+    An interface can contain variables the main purpose of these variable is to specify
+Constants at requirement level: Every interface variable is always public, static, final whether we are declaring or not 
+   interface Intf {
+       int X = 10;
+    }
+    public: To make the variable available for every implementation class
+    static: without existing object also implementation class can access this variable 
+    final: implementation class can access the variable but can't modify the variable
+    
+    Hence inside interface the following declarations are valid 
+     int x = 10; 👍 
+     public int x = 10; 👍  
+     public static int x = 10; 👍  
+     public static final int x = 20; 👍 
+     final int x = 10; 👍  
+     public final int x = 10; 
+     static final int x = 10;
+ 
+As interface variables are public static final  we can't declare with the following modifiers
+    private 👎 
+    protected 👎 
+    default 👎 
+    volatile 👎 
+    transient 👎 
+For interface variable it's mandatory to initialize at the time of declaration, otherwise we will get compile time error
+    int x; leads to compiletime error
+🥇 Exam point of view the question we can anticipate is the wrong combination of access specified to confuse. 
+
+    
