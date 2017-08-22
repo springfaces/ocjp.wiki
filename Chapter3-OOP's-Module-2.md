@@ -29,4 +29,12 @@ Basically the Is-A Relationship is Inheritance
 * we can not use child class reference to hold parent class objects
 
 
+The common functionality which is required for any java classes is defined in Object class and by keeping that class as Super class it's functionality by default available to every java class.
+
+                               Object 
+                                  |------------ String 
+                                  |------------ StringBuffer
+                                  |------------ Student .....
+           In the above mentioned common functionality required for any java class is provided by Object class
+
 
