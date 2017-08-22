@@ -50,3 +50,12 @@ class TestPriority
 * o/p reference to m1 is ambiguous.
 
  
+### In Overloading method resolution child-argument will get more priority than parent argument.
+
+    ex: 
+
+   Overriding is also know as "runtime polymorphism or dynamic polymorphism (or) Late binding"
+
+   Overriding method resolution is also know as Dynamic method dispatch
+
+
