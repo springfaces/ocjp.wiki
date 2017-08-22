@@ -10,3 +10,23 @@
                       add(int x, int y);
                       add(int x, int y, int z);
                      all the above 3 methods are Overloaded
+
+
+* Having Overloading concept in Java simplifies the programming 
+
+ `/**
+ @Desc: The below program demonstrate basic format of method overloading
+*/
+
+public class Test {
+
+	public void m1() {
+
+	}
+
+	public void m2() {
+
+	}
+
+}`
+
