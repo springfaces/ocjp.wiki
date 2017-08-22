@@ -24,3 +24,29 @@ public class Test {
 }
 `
 
+
+* In overloading more specific version will get highest priority 
+
+
+
+class TestPriority 
+{
+	public void m1(StringBuffer sb) {
+		System.out.println("String buffer");
+	}
+
+	public void m1(String s){
+		System.out.println("String class"); 
+	}
+
+	public static void main(String args[]) {
+		TestPriority tp = new TestPriority();
+		tp.m1("hello");
+		tp.m1(new StringBuffer("string"));
+		tp.m1(null);
+	}
+}
+
+* o/p reference to m1 is ambiguous.
+
+ 
