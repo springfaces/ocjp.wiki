@@ -18,4 +18,15 @@ Basically the Is-A Relationship is Inheritance
    `case3: P p =  new P(); p.m1(); true p.m2(); flase`
    `case4: C c1 = new P(); compiler error;`
 
+### Conclusion 
+
+* What ever the parent class has by default it is available to child class, hence child class reference can call both child and parent.
+
+* Whatever the child class has it is not available to parent. Hence on parent class reference we can only call parent class methods and we can not call child specific methods.
+
+* Parent class reference can be used to hold child class objects by using that reference we can call only parent class methods but we can not call child specific methods.
+
+* we can not use child class reference to hold parent class objects
+
+
 
