@@ -91,3 +91,12 @@ Co-Varient type is only applicable for Object type but not Primitive types
          1. native
          2. synchronized
          3. strictfp
+
+    final  -----> non final  --- not allowed
+    nonfinal -----> final  ----- allowed
+    abstract <-----> non-abstract ---- allowed
+    synchronized <-----> non-synchronized ----- allowed
+    native  <-----> non native  allowed
+
+8. While Overriding we can't decrease scope of the modifier but we can increase. The following are various acceptable overriding  private < default  < protected  < public 
+ 
