@@ -59,3 +59,35 @@ class TestPriority
    Overriding method resolution is also know as Dynamic method dispatch
 
 
+
+# Rules of Overriding 
+
+1. In Overriding methods names and arguments must be matched ie; method signature must be matched
+
+2. In Overriding return type must be matched. But this rule is applicable until 1.4 form version 1.5 onwards Co-Varient return types are allowed according to this child method return types need not be same as parent method return type. It's child classes allowed.
+
+       ex:
+            Object --------------> String  allowed
+ 
+            Number  --------------> Integer allowed
+ 
+            String  --------------> Object  not allowed
+  
+            Double  --------------> Integer not allowed
+
+Co-Varient type is only applicable for Object type but not Primitive types
+
+3. We can not override parent class final method.
+
+4. Private methods are not visible in child classes Hence Overriding concept is not applicable for private methods.
+
+5. Based on our requirement we can declare the same parent class private method in child class also it is valid but it is not overriding
+
+    for parent class abstract methods we should override in child class to provide implementation.
+
+6. We can Override parent class non-abstract method as abstract in child to stop parent class implementation availability to the child classes
+
+7 The following modifiers wont play any restrictions in overriding 
+         1. native
+         2. synchronized
+         3. strictfp
