@@ -147,4 +147,46 @@ Variables resolution always takes care by compile based on reference type runtim
 
 whether the variables are static or non static there is no change in result
 
+### Difference between Overloading and Overriding 
+
+property: method Names        🥇 
+
+  Overloading-> In Overloading method names must be same
+  Overriding -> In Overriding method names must be same
+
+property: arguments  🥇 
+
+  Overloading -> In Overloading arguments must be different
+  Overriding  -> In Overriding arguments must be same( including order)*
+
+
+property:  Method Signature  🥇 
+
+  Overloading -> In Overloading method signature should  be different
+  Overriding  -> In Overriding method signature must be same
+
+property:  return types  🥇 
+
+  Overloading -> In overloading return type is not restricted
+  Overriding  -> In overriding method signature should not be same co-variant return types are allowed
+
+property:  private, static, final methods  🥇 
+
+  Overloading -> In overloading they can be overloaded
+  Overriding  -> Can't be overridden
+
+property:  Access modifiers  🥇 
+
+  Overloading -> can be overloaded
+  Overriding  -> we can't decrease the scope
+
+property:  Throws  🥇 
+
+  Overloading -> no restriction
+  Overriding  -> size and level of checked exception we can't increase. But we can decrease no restriction for unchecked exceptions
+
+property: Method Resolution    🥇 
+
+  Overloading -> Method resolution happens at compile time, early binding, compile time polymorphism
+  Overriding  -> late binding or dynamic polymorphism
 
