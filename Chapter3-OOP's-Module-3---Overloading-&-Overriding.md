@@ -199,3 +199,31 @@ property: Method Resolution    🥇
 * In Overriding we have to check each and every thing.
 
 > In the examination identify the this point in the questions
+
+
+
+***
+
+
+#Polymorphism
+
+>poly means many 
+>morphs means forms
+ i.e; Polymorphism means many forms
+
+
+we can use same name to represent multi forms in polymorphism
+
+ ex: In overloading we can have a method with one type of implementation in parent but different type of implementation in child class
+     
+polymorphism can be categorized into two types 
+ 
+                 1. Compile time polymorphism  > Overloading method hiding
+                 2. Runtime polymorphism       > Overriding
+
+> The main 3 pillars of Oops are 
+     > Inheritance (reusability)
+     > Encapsulation (security + data hiding)
+     > Polymorphism ( flexibility  which defines many forms)
+
+
