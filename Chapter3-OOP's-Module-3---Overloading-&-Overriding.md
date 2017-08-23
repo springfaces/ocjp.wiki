@@ -120,4 +120,31 @@ Co-Varient type is only applicable for Object type but not Primitive types
 
  * If both parent & child class methods are static no compiler error and it seems like overriding but it is not, it is Method hiding.
 
-🥇  ### Method Hiding 
+🥇  Method Hiding 
+
+              Method Hiding                                          Overriding
+
+1)  Both methods should be static                         1) Both methods should be non-static
+
+2) Method resolution should take care by compiler         2) Method resolution should always takes care by jvm based on rt
+
+3) compile time, static polymorphism or early binding     3) Runtime polymorphism or dynamic polymorphism
+
+
+### Overriding w.r.t Var-arg methods
+
+We can't override a Var-arg method with general method if we are trying to override it will become overloading but not overriding 
+
+A Var-arg method should be overridden with Var-arg method only 
+
+If both parent and child class methods are var-arg then it will become overriding in this cas o/p is parent child
+
+### Overriding w.r.t variable 
+
+Overriding concept is not applicable for variables
+
+Variables resolution always takes care by compile based on reference type runtime object will not play any role in variable resolution.
+
+whether the variables are static or non static there is no change in result
+
+
