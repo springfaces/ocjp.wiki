@@ -57,3 +57,15 @@ Welcome to the ocjp wiki!
   * Crate and manipulate calendar date using classes from  java.time.LocalDateTime, java.time.format.DateTimeFormatter, java.time.Period
   * Declare and use Lambda expression that consumes a Lambda Predicate expression
  
+
+***
+### Tips on Studying for the Exam
+
+First and foremost, give yourself plenty of time to study. Java is a complex programming language, and you can't expect to cram what you need to know into a single study guide. It is a field best learned over time, by studying a subject and then applying your knowledge. Build yourself, especially if you're studying in addition to your regular duties at work.
+
+One easy technique to use in studying for certification exam is the 15 min per day effort. Simply study for a minimum of 15 min everyday It is small but significant commitment. If you have a day where you just can't focus, then give up at 15 min. If you have a day where it flows completely for you study longer. As long as you have more of the flow days, your chances of succeeding are excellent.
+
+We strongly recommend you to use flash cards when preparing the programmer's exam. You construct these cards yourself as you go through a chapter, capturing any topic you think might need more memorization or practice time. You can drill yourself with them by reading the question, thinking through the answer, and then the card over to see if you're correct.
+Or you can get another person to help you by holding up the cared with the question facing you and then verifying your answer. Most of our students have found these to be tremendously helpful, especially because they're so portable that while your in study mode you can take them everywhere...
+
+
