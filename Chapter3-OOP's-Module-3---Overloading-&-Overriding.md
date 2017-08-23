@@ -100,3 +100,24 @@ Co-Varient type is only applicable for Object type but not Primitive types
 
 8. While Overriding we can't decrease scope of the modifier but we can increase. The following are various acceptable overriding  private < default  < protected  < public 
  
+ * public ----> public 
+ * protected ----> protected/ public 
+ * default ------> default/protected/public 
+ * private ------> private method can't be overridden
+
+  This rule is applicable while implementing interface methods also 
+  Whenever we are implementing any interface methods compulsory it should be declared as public, because every interface method is public by default
+
+9. If child class throws some checked exception  then compulsory parent class method should throw the same checked exception or its parent class exception otherwise we will get compile time error
+
+   but the above rules is not applicable for unchecked exceptions
+
+### Overriding w.r.t Static Method 
+
+ * We can not override a static method as non-static
+
+ * We can not override a non static method as static 
+
+ * If both parent & child class methods are static no compiler error and it seems like overriding but it is not, it is Method hiding.
+
+🥇  ### Method Hiding 
