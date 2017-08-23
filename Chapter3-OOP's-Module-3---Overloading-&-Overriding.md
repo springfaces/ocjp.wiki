@@ -190,3 +190,12 @@ property: Method Resolution    🥇
   Overloading -> Method resolution happens at compile time, early binding, compile time polymorphism
   Overriding  -> late binding or dynamic polymorphism
 
+
+***
+
+
+* In Overloading we have to check only method names(they should be same) and arguments must be different, all remaining terms like return type, throws clause, access modifiers are not required to check.
+
+* In Overriding we have to check each and every thing.
+
+> In the examination identify the this point in the questions
