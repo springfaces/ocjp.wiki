@@ -154,3 +154,26 @@ We can use anywhere except in static area
 * **Interface can contain Constructor - false**
 * **Both Overloading and Overriding are applicable for constructor - false**
 * **Inheritance concept is applicable for constructors - false**
+
+
+### Typecasting 
+
+* Parent class can be used to hold child class object
+
+               **Parent p = new Child():**
+
+* Similarly interface can be used to hold implemented class Object
+  
+               **Runnable r = new Thread();
+
+       Syntax:     **A b = (C) d;**
+   
+              * A: class | interface
+              * b: reference type
+              * C: class | interface
+              * d: Object reference | Object 
+
+
+* Compiler Rule: 
+
+
