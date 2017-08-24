@@ -78,4 +78,38 @@ If a variable is inn read indirectly write only then we can't perform directly o
 
 ### Static Control flow in a Parent child related classes 
 
-       
+      Process: 
+         Identification of static members from pare to child 1 to 11
+         Execution of static variable assignment and static blocks starts from parent to child
+         Execution of child class main method because child class main method is overriding the
+         main method of parent class
+
+### Process 
+     Whenever we are trying to load child c lass then automatically parent class will be loaded to make parent class members available to the child class. Hence whenever we are executing child class the following is the flow with respect to static members step
+  
+     1. Identification of static member from parent to child 
+     2. Execution of static variables assignments and static blocks form parent to child
+     3. Execution of any child class main method(if the child class doesn't contain main method then automatically parent
+        class main() method will be executed) * 
+   Note: Whenever  we are loading child class automatically parent class will be loaded. But when ever we are loading parent class child class wont be loaded.
+
+
+## Instance Control Flow
+
+ Whenever we are creating an Object the following sequence of events will be performed automatically mean by jvm
+
+  1. Identification of instance variables assignments and instance blocks form top to bottom 
+  2. Execution of constructors 
+    Note: Static control flow is only one time activity and it will be performed at the time of class loading but  
+          instance control flow is not one time activity, for every Object creation it will be executed.
+
+ ### Instance control flow from parent to child
+
+   Whenever we are crating child class the following sequence of events will be performed automatically 
+       1. Identification of instance member form parent to child.
+       2. Execution of instance variable assignment and instance blocks only in parent class.
+       3. Execution of parent class constructor.
+       4. Execution of instance variables assignments and instance blocks only in child class.
+       5. Execution of child constructor.
+   
+
