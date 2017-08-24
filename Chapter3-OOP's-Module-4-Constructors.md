@@ -141,16 +141,16 @@ We can use anywhere except in static area
  * If parent class constructor throws checked Exception compulsory child class constructor should throws checked exception or its parent otherwise the code won't compile
 
 
-**Every class contains constructor - true**
-**Only concrete classes can contain Constructors but not abstract class - false**  
-**The name of the constructor need not be same as class name - false**
-**Return type is applicable for constructors - false**
-**The only applicable modifier for constructors are public and default - false**
-**If we are trying to declare a return type to a constructor will get an compiler time error - false**
-**Compiler will always generate a default constructor - true**
-**The access modifier to a default constructor is always default - false**
-**The first line of every constructor should be super - false**
-**If we are not writing anything the compiler will always place this() - false**
-**Interface can contain Constructor - false**
-**Both Overloading and Overriding are applicable for constructor - false**
-**Inheritance concept is applicable for constructors - false**
+* **Every class contains constructor - true**
+* **Only concrete classes can contain Constructors but not abstract class - false**   
+* **The name of the constructor need not be same as class name - false**
+* **Return type is applicable for constructors - false**
+* **The only applicable modifier for constructors are public and default - false**
+* **If we are trying to declare a return type to a constructor will get an compiler time error - false**
+* **Compiler will always generate a default constructor - true**
+* **The access modifier to a default constructor is always default - false**
+* **The first line of every constructor should be super - false**
+* **If we are not writing anything the compiler will always place this() - false**
+* **Interface can contain Constructor - false**
+* **Both Overloading and Overriding are applicable for constructor - false**
+* **Inheritance concept is applicable for constructors - false**
