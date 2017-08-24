@@ -151,4 +151,6 @@ We can use anywhere except in static area
 **The access modifier to a default constructor is always default - false**
 **The first line of every constructor should be super - false**
 **If we are not writing anything the compiler will always place this() - false**
-** **
+**Interface can contain Constructor - false**
+**Both Overloading and Overriding are applicable for constructor - false**
+**Inheritance concept is applicable for constructors - false**
