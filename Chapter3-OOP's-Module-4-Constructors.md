@@ -174,6 +174,13 @@ We can use anywhere except in static area
               * d: Object reference | Object 
 
 
-* Compiler Rule: 
+* Compiler Rule 1: 
 
+  C and type must have some relationship either parent to child or child to parent or some type) otherwise we will get compiletime error 
+            Object o = new String("raghu");
+            StringBuffer sb = (StringBuffer)o;
 
+            String s = new String("raghu");
+            Sb sb  = (Sb)s; leads to inconvertable types
+
+* Compiler rule 2: ------------------ ***incomplete
