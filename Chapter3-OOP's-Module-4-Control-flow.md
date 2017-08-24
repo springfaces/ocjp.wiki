@@ -10,8 +10,8 @@
 
 
 
-public class StaticBasic 
-{ 
+   public class StaticBasic 
+        { 
 	{
 			System.out.println("This is instance block "); 
 	}
