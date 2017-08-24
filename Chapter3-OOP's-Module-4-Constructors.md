@@ -84,6 +84,53 @@ runtime which constructor will be called we can expect its results duplicate and
    It contains only one line its is no argument call to super class constructor
 
  
+### Super & this
 
+ * The first line inside a constructor should be either super()  or this()
+ * If we are not writing anything inside the constructor jvm will always place super().
+
+Case 1: 
+     we have to keep either super() or this () only as the first line in the constructor
+           
+              class Test{
+               Test() { 
+                    super();
+                 }  
+              }
+
+
+case 2: 
+     Within  the constructor we can use either super() or this() but not both simultaneously
+            Test() { super(); this(); } // call to this must be the first statement in the constructor
+
+case 3: 
+     We can use super() and this() only inside the constructor if we use anywhere else in the class compiler will throws an error 
+
+  super() , this()  both are not allowed simultaneously inside the constructor 
+
+
+this() is used to call the current class constructor 
+
+Super() to call parent class constructor 
+
+
+super, this are keywords to refers super and current class instance members 
+
+We can use anywhere except in static area
+
+
+
+
+## Constructor Overloading 
+
+* A class can contain more than one constructor with different method signature  it is considered to be constructor overloading 
+
+
+* Inheritance and Overriding concepts are not allowed to constructors 
+
+* Every class in java including abstract class can contain constructor but interfaces are not allowed to have constructors
+
+
+ 
   
 
