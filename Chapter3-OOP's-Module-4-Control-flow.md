@@ -10,3 +10,32 @@
 
 
 
+public class StaticBasic 
+{ 
+	{
+			System.out.println("This is instance block "); 
+	}
+
+		static int x = 10;
+
+		static  {
+			System.out.println("static block 1");
+		}
+
+
+		public static void main(String []args) {
+				System.out.println("Inside main method");
+				m1();
+				StaticBasic  sb = new StaticBasic();
+		}
+
+		public static void m1() {
+			System.out.println("method m1");
+		}
+
+		static {
+				System.out.println("static block 2");
+		}
+
+		static int y = 20;
+}
