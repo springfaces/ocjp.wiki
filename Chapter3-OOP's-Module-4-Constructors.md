@@ -131,6 +131,12 @@ We can use anywhere except in static area
 * Every class in java including abstract class can contain constructor but interfaces are not allowed to have constructors
 
 
+* case1: Recursive method call in compile time error and recursive constructor call is also compile time error.
  
+  if the parent class contains same constructor then while writing child class we have to take special care about constructors
+ 
+  Whenever we are writing an constructor with arguments its highly recommended to write no argument constructor 
+
+
   
 
