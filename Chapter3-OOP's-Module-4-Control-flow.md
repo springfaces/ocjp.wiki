@@ -39,3 +39,16 @@
 
 		static int y = 20;
 }
+
+
+### Process
+
+* When ever we are trying to execute a java class, first that .class file should be loaded, at the time of class loading the following actions will be performed automatically.
+
+* Identification of static members from top to bottom 
+
+* Execution of static variables assignments and static blocks form top to bottom 
+
+* Execution of main Method.
+
+
