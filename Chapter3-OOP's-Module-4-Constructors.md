@@ -1,0 +1,89 @@
+# Constructors 
+**Object Creation is not enough its mandatory that we should preform initialization then only Object is in a position to provide response properly**
+
+**When ever we are creating an object some peace of code will be executed automatically to perform initialization this peace of code is nothing but a constructor. Hence the main Objective of constructor is to perform initialization fro the newly created object**
+
+
+
+
+  class Student {
+		private int rollNo;
+		private String firstName;
+		private String lastName;
+		private String email;
+
+		public Student() {
+		}
+
+		public Student(int rollNo, String firstName, String lastName, String email) {
+				this.rollNo = rollNo;
+				this.firstName = firstName;
+				this.lastName = lastName;
+				this.email = email;
+		}
+
+
+		public static void main(String []args) {
+				Student student = new Student();
+                Student student1  = new Student(1, "bogimi", "raghu", "raghu.bogim@gmail.com");
+			    System.out.println(student.toString());
+				System.out.println(student1.toString());
+		}
+
+		public String toString() {
+				return "rollNo: " + rollNo + " first name: " + firstName + " last name: " + lastName +" email: " + email;
+		}
+}
+
+
+### Instance block vs Constructor 
+
+  At the time of Object creation if we want to perform initialization of instance variable then we should go for Constructor 
+  Other than initialization activity if we want to perform any activity at the time of Object creation then we should go for Instance block 
+
+ We can't replace the constructor with the instance block the reason is that the constructor will accept parameters where as the instance block will not.
+
+Similarly we can't replace instance block with constructor because a class can contain more than one constructor. If we want to replace instance block with constructor then in every constructor we have to write instance block code because at 
+runtime which constructor will be called we can expect its results duplicate and crate maintenance problem.
+
+
+### Rules to define constructor 
+  1. The name of the constructor and the corresponding class should always be the same.
+  2. Return type concept is not applicable for constructor if so, by default it is considered as a class method.
+  3. The only applicable modifiers for the constructor are public, private, protected, default if wear trying to us
+     any other modifiers then we will get compile time error.
+  
+
+## Singleton Class
+   The process of creating single object per application or per scope or per session is called Singleton. Single class 
+   Object will be created and will be served for numerous calls such type of class is called Singleton class.
+
+           ex: Runtime ActionServlet.
+
+
+   The main advantage of singleton is instead of creating a separate object for every requirement we can will create only 
+   one instance mean single object
+   We can create our own Singleton class by declaring a private constructor and a factory method.
+          
+   **Factory Method** : By using class name if we call any method of that class and returns same class then that method is 
+   called as factory method.
+   
+      similarly we can crate doubleton, tripleton .........etc
+
+
+### Default Constructor
+
+   * If we are not writing any constructor the compiler will always generate default constructor.
+   * If we are creating at least one constructor then compiler will not generate a constructor.
+   * A call will contain  explicit or implicit constructor.
+
+ ### Prototype of default constructor:
+
+   It is always no argument constructor
+   The access modifier of default constructor is same as class modifier but this rule is applicable 
+   It contains only one line its is no argument call to super class constructor
+
+ 
+
+  
+
