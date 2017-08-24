@@ -51,4 +51,31 @@
 
 * Execution of main Method.
 
+### Read Indirectly write only static 
+If a variable is inn read indirectly write only then we can't perform directly otherwise we will et compile time error saying illegal forward reference
 
+ public class Riwos{
+	 static {
+		System.out.println(x);
+	 }
+	 static int x = 10;
+	
+}
+
+### Static Block: 
+ 
+* At the time of class loading if we want to perform any activity we have to define that activity inside static block because static blocks will be executed at the time of class loading
+
+* With in a class we can take any no of static block but all the static blocks will be executed in a sequential order
+
+ ex: After loading jdbc driver class we have to register driver with driver manager but every driver class contains a 
+     static block to perform his activity at the time of driver class loading automatically we are not responsible to 
+     perform register explicitly.
+ 
+ ex: At the time of class loading compulsory we have to load the corresponding native libraries hece we can define this
+     step inside the static block 
+
+
+### Static Control flow in a Parent child related classes 
+
+       
